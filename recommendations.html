@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recommendations | The Scent HQ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>The Scent HQ</h1>
+        <p>Your Guide to Finding the Perfect Fragrance</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="men.html">Men's Fragrances</a>
+        <a href="women.html">Women's Fragrances</a>
+        <a href="unisex.html">Unisex Fragrances</a>
+        <a href="guide.html">Fragrance Guide</a>
+        <a href="recommendations.html">Recommendations</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Find Your Perfect Fragrance</h2>
+            <p>Everyone has a unique personality and
+            style. Use our fragrance finder to discover
+            a scent that matches your preferences.</p>
+        </section>
+
+        <section>
+            <h2>Fragrance Finder</h2>
+
+            <form id="fragranceForm">
+
+                <label for="category">Fragrance Category:</label>
+                <select id="category" name="category" required>
+                    <option value="">Select a category</option>
+                    <option value="men">Men's</option>
+                    <option value="women">Women's</option>
+                    <option value="unisex">Unisex</option>
+                </select>
+
+                <label for="occasion">Occasion:</label>
+                <select id="occasion" name="occasion" required>
+                    <option value="">Select an occasion</option>
+                    <option value="everyday">Everyday Wear</option>
+                    <option value="date">Date Night</option>
+                    <option value="formal">Special Occasion</option>
+                </select>
+
+                <label for="scent">Preferred Scent:</label>
+                <select id="scent" name="scent" required>
+                    <option value="">Select a scent</option>
+                    <option value="fresh">Fresh</option>
+                    <option value="sweet">Sweet</option>
+                    <option value="woody">Woody</option>
+                    <option value="floral">Floral</option>
+                </select>
+
+                <button type="submit">Find My Fragrance</button>
+
+            </form>
+
+            <p id="result" aria-live="polite"></p>
+        </section>
+
+        <section>
+            <h2>Before You Purchase</h2>
+            <ul>
+                <li>Sample fragrances before buying.</li>
+                <li>Allow the fragrance to develop on your skin.</li>
+                <li>Consider your budget and lifestyle.</li>
+                <li>Choose a scent that reflects your personality.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Scent HQ. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
